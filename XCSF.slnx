@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Xcsf.Core/Xcsf.Core.csproj" />
+    <Project Path="src/Xcsf.Navigation.Desktop/Xcsf.Navigation.Desktop.csproj" />
+    <Project Path="src/Xcsf.Navigation/Xcsf.Navigation.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Xcsf.Navigation.Tests/Xcsf.Navigation.Tests.csproj" />
+  </Folder>
+</Solution>
